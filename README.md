@@ -6,20 +6,6 @@ It includes biometric authentication, claim and transaction history, address man
 ## Download Links
 
 
-### [LATEST 1.1.8](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.8)
-#### [1.1.6](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.6)
-#### [1.1.5](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.5)
-#### [1.1.4](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.4)
-#### [1.1.3](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.3)
-#### [1.1.2](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.2)
-#### [1.1.1](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.1.1)
-#### [1.0.6](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.6)
-#### [1.0.5](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.5-beta)
-#### [1.0.4](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.4-beta)
-#### [1.0.3](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.3-beta)
-#### [1.0.2](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.2-beta)
-#### [1.0.1](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.1-beta) 
-#### [1.0.0](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/1.0.0-beta)
-
+### [LATEST 1.2.0](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/v1.2.0)
 
 
