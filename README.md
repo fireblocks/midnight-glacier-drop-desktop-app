@@ -6,6 +6,7 @@ It includes biometric authentication, claim and transaction history, address man
 ## Download Links
 
 
-### [LATEST 1.2.0](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/v1.2.0)
+### [LATEST 1.3.0](http://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/v1.3.0)
+#### [1.2.0](https://github.com/fireblocks/midnight-glacier-drop-desktop-app/releases/tag/v1.2.0)
 
 
